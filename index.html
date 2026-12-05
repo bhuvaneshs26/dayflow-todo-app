@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple, transparent pricing — Project Management</title>
+  <meta name="description" content="Compare Starter, Pro, and Team project management plans with monthly or yearly billing.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%234f46e5'/%3E%3Cpath%20d='M9%2016.5l4.5%204.5L23%2011.5'%20fill='none'%20stroke='%23ffffff'%20stroke-width='3'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1 class="visually-hidden">Pricing plans</h1>
+
+    <section id="pricing" class="pricing" aria-labelledby="pricing-title" data-billing="monthly">
+      <div class="pricing__container">
+        <header class="pricing__header">
+          <h2 id="pricing-title" class="pricing__title">Simple, transparent pricing</h2>
+          <p class="pricing__subtitle">Pick the plan that fits your team. Switch to yearly billing and save 20%.</p>
+
+          <div class="billing-toggle" role="group" aria-label="Billing period">
+            <button type="button" class="billing-toggle__btn active" data-cycle="monthly" aria-pressed="true">Monthly</button>
+            <button type="button" class="billing-toggle__btn" data-cycle="yearly" aria-pressed="false">Yearly <span class="billing-toggle__tag">Save 20%</span></button>
+          </div>
+        </header>
+
+        <p class="visually-hidden" role="status"></p>
+
+        <div class="plans">
+          <article class="plan" aria-labelledby="plan-starter">
+            <h3 id="plan-starter" class="plan__name">Starter</h3>
+            <p class="plan__desc">For individuals getting started</p>
+
+            <div class="plan__pricing">
+              <p class="plan__price">
+                <span class="plan__currency">$</span><span class="plan__amount" data-monthly="10" data-yearly="96">10</span> <span class="plan__period" data-monthly="per month" data-yearly="per year">per month</span>
+              </p>
+              <span class="plan__save" data-monthly="" data-yearly="Save $24"></span>
+            </div>
+            <p class="plan__note" data-monthly="Billed monthly, cancel anytime" data-yearly="Billed yearly, works out at $8/mo">Billed monthly, cancel anytime</p>
+
+            <ul class="plan__features">
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>3 active projects</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>5 GB storage</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Basic task boards</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Community support</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Weekly progress summary</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn btn--outline">Choose Starter</button>
+          </article>
+
+          <article class="plan plan--popular" aria-labelledby="plan-pro">
+            <h3 id="plan-pro" class="plan__name">Pro</h3>
+            <span class="ribbon ribbon--popular">Popular</span>
+            <p class="plan__desc">For freelancers and growing studios</p>
+
+            <div class="plan__pricing">
+              <p class="plan__price">
+                <span class="plan__currency">$</span><span class="plan__amount" data-monthly="25" data-yearly="240">25</span> <span class="plan__period" data-monthly="per month" data-yearly="per year">per month</span>
+              </p>
+              <span class="plan__save" data-monthly="" data-yearly="Save $60"></span>
+            </div>
+            <p class="plan__note" data-monthly="Billed monthly, cancel anytime" data-yearly="Billed yearly, works out at $20/mo">Billed monthly, cancel anytime</p>
+
+            <ul class="plan__features">
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Unlimited projects</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>50 GB storage</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Advanced analytics</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Custom workflow automations</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Priority email support</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn btn--primary">Choose Pro</button>
+          </article>
+
+          <article class="plan plan--best" aria-labelledby="plan-team">
+            <h3 id="plan-team" class="plan__name">Team</h3>
+            <span class="ribbon ribbon--best">Best Value</span>
+            <p class="plan__desc">For teams that ship together</p>
+
+            <div class="plan__pricing">
+              <p class="plan__price">
+                <span class="plan__currency">$</span><span class="plan__amount" data-monthly="60" data-yearly="576">60</span> <span class="plan__period" data-monthly="per month" data-yearly="per year">per month</span>
+              </p>
+              <span class="plan__save" data-monthly="" data-yearly="Save $144"></span>
+            </div>
+            <p class="plan__note" data-monthly="Billed monthly, cancel anytime" data-yearly="Billed yearly, works out at $48/mo">Billed monthly, cancel anytime</p>
+
+            <ul class="plan__features">
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Up to 10 team members</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>500 GB shared storage</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Roles and permissions</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Team analytics dashboard</span>
+              </li>
+              <li class="plan__feature">
+                <svg class="plan__check" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" class="plan__check-bg"></circle>
+                  <path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Dedicated onboarding session</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn btn--outline">Choose Team</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__note">Demo project. All plans and prices are fictional.</p>
+  </footer>
+</body>
+</html>
